@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "rimeproxies": { "url": "https://rimeproxies.com/api/mcp" }
+  }
+}

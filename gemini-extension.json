@@ -1,0 +1,10 @@
+{
+  "name": "rimeproxies",
+  "version": "1.1.0",
+  "description": "Read-only access to a RimeProxies proxy account: targeted proxy lines, plan usage and proxy checks.",
+  "mcpServers": {
+    "rimeproxies": {
+      "httpUrl": "https://rimeproxies.com/api/mcp"
+    }
+  }
+}
