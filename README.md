@@ -1,6 +1,6 @@
 # RimeProxies MCP server
 
-Connect an AI assistant to your [RimeProxies](https://rimeproxies.com) proxy account. It can read your balance, plans and usage, make proxy lines for a country, US state, city or carrier, test a proxy and write the code to use it. It can only read: it can't buy, renew, top up or change anything.
+Connect an AI assistant to your [RimeProxies](https://rimeproxies.com) proxy account. It can read your balance, plans and usage, make proxy lines for a country, US state, city, internet provider or carrier, test a proxy and write the code to use it. It can only read: it can't buy, renew, top up or change anything.
 
 The server runs at rimeproxies.com, so there is nothing to install or host. This repository holds the setup steps, the [MCP Registry](https://registry.modelcontextprotocol.io) entry (`server.json`), a Gemini CLI extension and example configs.
 
@@ -135,14 +135,14 @@ All nine tools only read.
 | `list_plans` | Lists your plans with their product, status, expiry and usage. |
 | `get_plan` | Reads one plan's host, ports, username, password, expiry and usage. |
 | `plan_usage` | Reads a plan's traffic over the last hour, 6 hours, day, week, month or all time, and when a metered plan runs out at its pace over the last 24 hours. |
-| `list_locations` | Lists what a plan can target: countries, US states, cities and mobile carriers. |
-| `generate_proxies` | Builds up to 500 proxy lines for a plan, rotating or sticky, for a country, US state, city or ASN. |
+| `list_locations` | Lists what a plan can target: countries, US states, cities, internet providers and mobile carriers. |
+| `generate_proxies` | Builds up to 500 proxy lines for a plan, rotating or sticky, for a country, US state, city, internet provider or mobile carrier. |
 | `check_proxy` | Sends a request through a proxy and reports the exit IP, its location and the latency. |
 | `code_snippet` | Writes a ready-to-run example for a proxy line in cURL, Python or Node.js. |
 
 Ask in plain words, for example:
 
-- "make 20 sticky proxies in Los Angeles from my residential plan"
+- "make 20 sticky proxies in Chicago from my residential plan"
 - "how much did my mobile plan use this week?"
 - "show me Python code for one of these lines"
 
